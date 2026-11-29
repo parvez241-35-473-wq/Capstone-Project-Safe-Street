@@ -1,0 +1,17 @@
+{
+  "name": "safestreet",
+  "version": "1.0.0",
+  "private": true,
+  "description": "SafeStreet - civic-tech hazard reporting platform",
+  "scripts": {
+    "install:all": "npm install --prefix artifacts/api-server && npm install --prefix artifacts/safestreet",
+    "postinstall": "npm run install:all",
+    "server": "npm run dev --prefix artifacts/api-server",
+    "client": "npm run dev --prefix artifacts/safestreet",
+    "db:setup": "node artifacts/api-server/src/db/setup.js",
+    "db:seed": "node artifacts/api-server/src/db/seed.js",
+    "build": "npm run build --prefix artifacts/safestreet",
+    "dev": "echo 'Run npm run server and npm run client in two separate terminals'"
+  },
+  "license": "MIT"
+}

@@ -1,0 +1,8 @@
+node_modules/
+.env
+dist/
+build/
+artifacts/api-server/uploads/*
+!artifacts/api-server/uploads/.gitkeep
+.DS_Store
+*.log
